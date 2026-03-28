@@ -6,6 +6,9 @@ Rails.application.routes.draw do
   get "up" => "rails/health#show", as: :rails_health_check
   post "/orders" => "orders#create"
   post "/users" => "users#create"
+  get "/top_customers" => "users#top_customers"
+  get "/top_customers_30_days" => "users#top_customers_30_days"
+  get "/top_customers_with_pagination" => "users#top_customers_with_pagination"
   # Defines the root path route ("/")
   # root "posts#index"
 end
